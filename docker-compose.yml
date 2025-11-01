@@ -1,0 +1,21 @@
+version: '4.49.0'
+
+services:
+
+  db:
+    image: postgre:14-alpine
+    container_name: postgre_esportes
+    restart: always
+
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: esportes_db
+
+      ports: "5432:5432"
+
+      volumes:
+       - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

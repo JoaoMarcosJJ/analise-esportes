@@ -1,0 +1,9 @@
+__pytcahce__/
+*.pyc
+.venv/
+venv/
+
+*.env
+.env*
+
+*.log
